@@ -1,0 +1,28 @@
+/* ホワイト（何も指定しないときの標準） */
+:root {
+  --bg: #FAFAF8;       /* 背景 */
+  --panel: #FFFFFF;    /* パネル */
+  --text: #16161A;     /* 文字 */
+  --text-sub: #8A8A82; /* 補助文字 */
+  --line: #E4E4DE;     /* 線 */
+  --cell: #ECECE8;     /* セル（空） */
+  --xp: #7C5CFF;       /* XP */
+}
+
+/* ダーク */
+:root[data-theme="dark"] {
+  /* ↓ ここをあなたが書く */
+  --bg:#121218;
+  --panel:#1E1B2E;
+  --text:#F2F2FF;
+  --text-sub:#A79FC4;
+  --line:#2C2C4A;
+  --cell:#23233A;
+  --xp:#B79CFF;
+}
+
+/* 色を実際に使う場所 */
+body {
+  background: var(--bg);
+  color: var(--text);
+}
