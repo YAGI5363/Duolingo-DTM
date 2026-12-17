@@ -21,6 +21,16 @@
   --xp:#B79CFF;
 }
 
+/* track color */
+:root{
+    --kick:#FF6B4A;
+    --snare:#FFB020;
+    --hat:#00B8A9;
+    --bass:#7C5CFF;
+    --chord:#00B8A9;
+    --melody:#FF3E9A;
+}
+
 /* 色を実際に使う場所 */
 body {
   background: var(--bg);
