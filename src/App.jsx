@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -6,6 +6,31 @@ import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
+  const [theme, setTheme] = useState('light')
+  const drums = [ /*ここに キック、スネア、ハイハット を入れる*/ ]
+
+  function App() {
+    const[count, setCount] = useState(0)
+    const[theme, setTheme] = useState('light')
+    const druums = ['キック','スネア','ハイハット']
+  }
+  
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme
+  }, [theme])
+
+  function toggleTheme(){
+    //以下を自分で書く
+    if(theme == 'light'){
+      setTheme('dark');
+    }else{
+      setTheme('light');
+    }
+
+    <ul>
+      {dsums.map((name) => <li key={name}>{name}</li>)}
+    </ul>
+  }
 
   return (
     <>
@@ -17,6 +42,12 @@ function App() {
         </div>
         <div>
           <h1>はじめてのビート</h1>
+          <button type="button" onClick={toggleTheme}>
+            {theme === 'light' ? 'ダークにする' : 'ホワイトにする'}
+          </button>
+          <ul>
+            {drums.map((name) => <li key={name}>{name}</li>)}
+          </ul>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
